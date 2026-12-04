@@ -83,7 +83,8 @@
     return file === '' || file === 'index.html' ? 'index' : file.replace(/\.html$/, '');
   })();
   const meta = C.meta || {};
-  const pageMeta = meta.pages?.[pageKey];
+  const isEpk = document.body?.dataset.page === 'epk';
+  const pageMeta = isEpk ? null : meta.pages?.[pageKey];
   const absoluteUrl = value => {
     if (!value) return '';
     if (/^https?:\/\//i.test(value)) return value;
@@ -159,7 +160,7 @@
       const preferred = Array.isArray(releaseHero.preferredLinks) ? releaseHero.preferredLinks : ['presave','spotify','youtube','apple'];
       for (const key of preferred) if (r?.links?.[key]) return r.links[key];
       const first = Object.values(r?.links || {}).find(Boolean);
-      return first || releaseHero.fallbackHref || 'music.html';
+      return first || releaseHero.fallbackHref || 'music';
     };
 
     if (releaseHero.enabled !== false && latestRelease) {
@@ -216,7 +217,7 @@
       heroCard?.classList.remove('has-release');
       q('.hero-right')?.classList.remove('has-release');
       if (heroCard) {
-        heroCard.href = 'music.html';
+        heroCard.href = 'music';
         heroCard.setAttribute('aria-label', 'CAOTIX Music');
         heroCard.removeAttribute('target');
         heroCard.removeAttribute('rel');
@@ -313,7 +314,7 @@
       const getBadge=(r)=>{
         if(r===nextUpcoming){
           if(r.dateLabel) return r.dateLabel;
-          return r.date?`COMING ${formatReleaseDate(r.date)}`:'COMING SOON';
+          return r.date?`SAVE THE DATE ${formatReleaseDate(r.date)}`:'COMING SOON';
         }
         if(r===latestReleased) return 'OUT NOW';
         return '';
@@ -370,7 +371,7 @@
 
   // Contact page
   if (q('.contact-wrap')) {
-    const K=C.contact||{};
+    const K=(isEpk ? window.CAOTIX_EPK : C.contact)||{};
     text(q('.page-hero .pink-tape'),K.heroTape);
     text(q('.page-hero .page-tagline'),K.tagline);
     text(q('.contact-sheet .black-tape'),K.label);

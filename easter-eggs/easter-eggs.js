@@ -11,7 +11,7 @@
     buffer = '';
     logoStep = 0;
     window.clearTimeout(logoTimer);
-    window.location.href = [110,56,107,50,112,47,105,110,100,101,120,46,104,116,109,108].map(n=>String.fromCharCode(n)).join('');
+    window.location.href = [110,56,107,50,112,47].map(n=>String.fromCharCode(n)).join('');
   };
 
   
@@ -1133,7 +1133,7 @@
   });
 })();
 
-(()=>{const mark=document.querySelector('.copyright-mark');if(!mark)return;const e=document.createElement('button');e.className='u7k';e.type='button';e.tabIndex=-1;e.setAttribute('aria-label','');mark.appendChild(e);e.addEventListener('click',()=>{location.href=[113,52,109,55,118,47,105,110,100,101,120,46,104,116,109,108].map(n=>String.fromCharCode(n)).join('')})})();
+(()=>{const mark=document.querySelector('.copyright-mark');if(!mark)return;const e=document.createElement('button');e.className='u7k';e.type='button';e.tabIndex=-1;e.setAttribute('aria-label','');mark.appendChild(e);e.addEventListener('click',()=>{location.href=[113,52,109,55,118,47].map(n=>String.fromCharCode(n)).join('')})})();
 /* Merch Easter egg: Decay or Grow – staged fracture build-up from hairline cracks to full rupture. */
 (() => {
   const trigger = document.querySelector('[data-decay-grow-trigger]');

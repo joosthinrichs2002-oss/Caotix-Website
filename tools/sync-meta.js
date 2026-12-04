@@ -31,7 +31,7 @@ function sync(name, cfg) {
   let html = fs.readFileSync(file, 'utf8');
   const title = cfg.title || meta.siteName || 'CAOTIX';
   const desc = cfg.description || '';
-  const canonical = abs(cfg.path || (name === 'index' ? '/' : `/${filename}`));
+  const canonical = abs(cfg.path || (name === 'index' ? '/' : `/${name}`));
   const image = abs(cfg.image || site.socialImage || 'assets/caotix-social.jpg');
   const imageAlt = cfg.imageAlt || site.socialImageAlt || 'CAOTIX';
 

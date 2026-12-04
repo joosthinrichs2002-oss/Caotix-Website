@@ -203,7 +203,7 @@
       if (place) place.textContent = L.homeNoDatesPlace || "Keep an eye on the live page.";
       if (statusNode) statusNode.hidden = true;
       if (button) {
-        button.href = "live.html";
+        button.href = "live";
         button.textContent = L.homeNoDatesButton || "Live page";
         button.removeAttribute("target");
         button.removeAttribute("rel");
@@ -234,7 +234,7 @@
 
     if (button) {
       const blocksTicket = ["soldout", "cancelled", "postponed"].includes(status);
-      const href = !blocksTicket && next.ticket ? next.ticket : (next.info || "live.html");
+      const href = !blocksTicket && next.ticket ? next.ticket : (next.info || "live");
       button.href = href;
       button.textContent = !blocksTicket && next.ticket
         ? (L.homeTicketText || "Get tickets")

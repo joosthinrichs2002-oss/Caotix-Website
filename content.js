@@ -11,7 +11,7 @@
  * - Nach fast jeder Zeile steht ein Komma.
  * - Bilder liegen im Ordner "assets".
  * - Datumsformat: YYYY-MM-DD (z. B. 2027-03-06).
- * - Ausführliche Anleitung: README.md
+ * - Kurzanleitung: README.md
  */
 
 window.CAOTIX_CONTENT = {
@@ -42,42 +42,42 @@ window.CAOTIX_CONTENT = {
         description: "CAOTIX ist eine Alternative-Metal-Band aus Meppen. Druckvolle Riffs, melodische Hooks und rohe Live-Energie – Musik, Liveshows und News auf der offiziellen Website."
       },
       band: {
-        path: "/band.html",
+        path: "/band",
         title: "Band – CAOTIX | Alternative Metal aus Meppen",
         description: "Lerne CAOTIX kennen: Alternative Metal aus Meppen, fünf Musiker, druckvolle Riffs, melodische Hooks und rohe Live-Energie."
       },
       music: {
-        path: "/music.html",
+        path: "/music",
         title: "Musik – CAOTIX | Songs & EP´s",
         description: "Musik von CAOTIX aus Meppen: Songs, Releases, Tracklists und Streaming-Links auf der offiziellen Website."
       },
       members: {
-        path: "/members.html",
+        path: "/members",
         title: "Bandmitglieder – CAOTIX | Die fünf hinter dem Lärm",
         description: "Mona, Joost, Jannick, Andreas und Theo: Lerne die fünf Mitglieder von CAOTIX und ihre Rollen in der Alternative-Metal-Band aus Meppen kennen."
       },
       live: {
-        path: "/live.html",
+        path: "/live",
         title: "CAOTIX Live | Konzerte & Termine",
         description: "Alle kommenden Konzerte und Live-Termine von CAOTIX. Finde heraus, wann die Alternative-Metal-Band aus Meppen als Nächstes auf der Bühne steht."
       },
       merch: {
-        path: "/merch.html",
+        path: "/merch",
         title: "CAOTIX Merch | Offizieller Band-Merch",
         description: "CAOTIX Merch gibt's direkt bei unseren Shows am Merchstand. Kein Onlineshop – aktuelle Konzerttermine findest du auf unserer Live-Seite."
       },
       contact: {
-        path: "/contact.html",
+        path: "/contact",
         title: "Kontakt & Booking – CAOTIX",
         description: "Booking, Presse und Kontakt für CAOTIX. Anfragen für Shows, Festivals, Support-Slots und Presse direkt an die Band."
       },
       impressum: {
-        path: "/impressum.html",
+        path: "/impressum",
         title: "Impressum – CAOTIX",
         description: "Impressum der offiziellen Website von CAOTIX."
       },
       datenschutz: {
-        path: "/datenschutz.html",
+        path: "/datenschutz",
         title: "Datenschutz – CAOTIX",
         description: "Datenschutzerklärung der offiziellen Website von CAOTIX."
       }
@@ -88,8 +88,8 @@ window.CAOTIX_CONTENT = {
     kicker: "Meppen // Alternative Metal // {YEAR}",
     tape: "Noise from the Northwest.",
     intro: "Fünf Leute, zu viel Lautstärke und eine Debüt-EP in Arbeit. CAOTIX klingt nicht sauber, nicht brav und schon gar nicht nach Hintergrundmusik.",
-    primaryButton: { label: "See us live", href: "live.html" },
-    secondaryButton: { label: "First EP", href: "music.html" },
+    primaryButton: { label: "See us live", href: "live" },
+    secondaryButton: { label: "First EP", href: "music" },
 
     // Große Release-Fläche rechts auf der Startseite.
     // Solange music.releases leer ist, bleiben X + Pre-Release-Sticker aktiv.
@@ -100,12 +100,12 @@ window.CAOTIX_CONTENT = {
       preReleaseAlt: "CAOTIX X",
       preReleaseSticker: "DEBUT EP\nIN THE WORKS",
       releasedSticker: "OUT NOW\n{TITLE}",
-      upcomingSticker: "COMING {DATE}\n{TITLE}",
+      upcomingSticker: "SAVE THE DATE {DATE}",
       upcomingUndatedSticker: "COMING SOON\n{TITLE}",
       releasedButton: "Listen now",
       upcomingButton: "Release details",
       fallbackButton: "Music",
-      fallbackHref: "music.html",
+      fallbackHref: "music",
       preferredLinks: ["presave", "spotify", "youtube", "apple"]
     },
     sticker: "DEBUT EP\nIN THE WORKS",
@@ -167,13 +167,13 @@ window.CAOTIX_CONTENT = {
   members: [
     {
       id: "mona", name: "Mona", role: "Vocals", image: "assets/mona.webp", placeholder: false,
-      bio: "Vorne am Mikro, aber längst nicht nur dort wichtig. Mona hält bei CAOTIX organisatorisch erstaunlich viele Fäden zusammen, kümmert sich um Gig-Möglichkeiten und sorgt meistens dafür, dass aus „müssten wir mal“ irgendwann tatsächlich ein Plan wird. Und wenn es irgendwo etwas durchzusetzen gibt, stehen die Chancen ziemlich gut, dass sie einen Weg findet.",
+            bio: "Mona ist bei CAOTIX nicht nur für die Vocals zuständig, sondern ist auch das organisatorische Rückgrat der Band. Sie kümmert sich um Gig-Möglichkeiten, behält den Überblick und sorgt dafür, dass aus „wir könnten mal….“ ein „wir machen das!“ wird. Sie hält die Kontrolle zwischen dem ganzen Chaos und setzt die Dinge durch.",
       facts: [
         ["Weapon of choice", "Voice / confidence / persistence"],
         ["Job", "Vocals / hooks / getting things done"],
         ["Stage rule", "If you mean it, people hear it"],
-        ["Influences", "Spiritbox / Jinjer / Bring Me The Horizon / Architects / Paramore"],
-        ["Where it started", "Started singing, stayed for the noise – and somewhere along the way also became the person who actually makes sure things happen."]
+        ["Influences", "Paramore / Måneskin / Bring me the Horizon / Black Veil Brides / Falling in Reverse"],
+        ["Where it started", "Started singing as soon as she could talk and stayed for the noise - and somewhere along the way she became the person who makes sure things actually happen."]
       ]
     },
     {
@@ -183,7 +183,7 @@ window.CAOTIX_CONTENT = {
         ["Weapon of choice", "6 strings. 7 if necessary."],
         ["Job", "Leads / demos / making it heavier"],
         ["Amp rule", "If in doubt, add gain."],
-        ["Influences", "Lorna Shore / Knocked Loose / Spiritbox / Architects / Bring Me The Horizon"],
+        ["Influences", "Lorna Shore / Knocked Loose / Spiritbox / Landmvrks / Limp Bizkit"],
         ["Where it started", "Started playing guitar in second grade. School bands came first. Proper noise came later."]
       ]
     },
@@ -277,6 +277,20 @@ window.CAOTIX_CONTENT = {
       "Sobald die ersten Songs draußen sind, landen hier Cover, Tracklist, Spotify, YouTube und weitere Streaming-Links."
     ],
     releases: [
+        {
+    type: "SINGLE",
+    title: "From Above",
+    date: "2027-01-01",
+    cover: "assets/from-above.webp",
+    description: "The debut single from CAOTIX.",
+    tracks: ["From Above"],
+    links: {
+      presave: "",
+      spotify: "",
+      youtube: "",
+      apple: ""
+    }
+  }
     ]
   },
 
@@ -311,33 +325,6 @@ window.CAOTIX_CONTENT = {
       body: "Hallo CAOTIX,\n\nich möchte euch für folgende Veranstaltung anfragen:\n\nDatum: \nVenue / Location: \nArt des Events: \nWeitere Infos: \n\nMit freundlichen Grüßen\n"
     },
 
-    production: {
-      label: "PRODUCTION",
-      headline: "READY FOR THE STAGE.",
-      text: "Alles Wichtige für Bühne und Technik – ohne Mail-Pingpong.",
-      downloads: [
-        { label: "TECHNICAL RIDER ↓", meta: "PDF · INPUT LIST / MONITORING / TECH", href: "assets/downloads/CAOTIX_Technical_Rider.pdf" },
-        { label: "STAGE PLOT ↓", meta: "PDF · POSITIONS / MONITORS / SIGNAL", href: "assets/downloads/CAOTIX_Stage_Plot.pdf" }
-      ],
-      note: "Hospitality & weitere Produktionsdetails gibt's nach bestätigtem Booking."
-    },
-
-    press: {
-      label: "PRESS / MEDIA",
-      headline: "TAKE WHAT YOU NEED.",
-      text: "EPK, Pressetext, Logos und das komplette Press-Fotokit stehen direkt zum Download bereit.",
-      button: "PRESS ANFRAGE ↗",
-      subject: "CAOTIX Presseanfrage",
-      body: "Hallo CAOTIX,\n\nich habe folgende Presse-/Medienanfrage:\n\nMedium / Projekt: \nAnfrage: \nDeadline: \n\nMit freundlichen Grüßen\n",
-      downloads: [
-        { label: "EPK BUNDLE ↓", meta: "ZIP · PRESS TEXT / LOGOS / PRESS PHOTOS / TECH RIDER / STAGE PLOT", href: "assets/downloads/CaotiX_EPK.zip", featured: true },
-        { label: "PRESS PHOTO KIT ↓", meta: "ZIP · 9 JPGS · PRESS + LIVE PHOTOS", href: "assets/downloads/CAOTIX_Press_Photos.zip" },
-        { label: "PRESS TEXT ↓", meta: "ZIP · SHORT + LONG / PDF + TXT", href: "assets/downloads/CaotiX_Press_Text.zip" },
-        { label: "LOGO PACK ↓", meta: "ZIP · PNG + SVG / BLACK + WHITE", href: "assets/downloads/CaotiX_Logo_Pack.zip" }
-      ],
-      pendingText: "Im EPK-Bundle stecken Pressetext, Logos, Technical Rider, Stage Plot und die ausgewählten Originalfotos in voller Auflösung."
-    },
-
     generalLabel: "GENERAL CONTACT",
     mailSubject: "CAOTIX Anfrage",
     mailBody: "Hallo CAOTIX,\n\nich habe folgende Anfrage:\n\n\n\nMit freundlichen Grüßen\n",
@@ -347,7 +334,7 @@ window.CAOTIX_CONTENT = {
 
   aux: {
     mode: "text",
-    displayText: "XX.XX.XXXX",
-    targetDate: "2027-01-01T00:00:00+01:00"
+    displayText: "05.03.2027",
+    targetDate: "2027-03-05T00:00:00+01:00"
   }
 };

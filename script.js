@@ -466,6 +466,7 @@ if (releaseModal) {
    Nach Kampagnenende diesen kompletten Block entfernen und anschließend
    /easter-eggs/ und /q4m7v/ löschen. /n8k2p/ (CTX) bleibt dauerhaft bestehen. */
 (() => {
+  if (document.body?.dataset.page === 'epk') return;
   const css = document.createElement('link');
   css.rel = 'stylesheet';
   css.href = 'easter-eggs/easter-eggs.css';
