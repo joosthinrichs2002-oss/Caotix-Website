@@ -1,0 +1,29 @@
+# CAOTIX – Webhosting im Domain-Hauptverzeichnis
+# HTTPS im STRATO Kunden-Login über „SSL erzwingen“ aktivieren.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+RewriteEngine On
+
+# Interne Pflegeunterlagen und Werkzeuge nicht öffentlich ausliefern.
+RewriteRule ^(?:tools(?:/|$)|sync-meta\.cmd$|(?:.*/)?README\.md$) - [R=404,L,NC]
+
+# Alte HTML-Adressen auf die einheitlichen Clean URLs umleiten.
+# THE_REQUEST verhindert Schleifen beim internen Rewrite.
+RewriteCond %{THE_REQUEST} "\s/+index\.html[?\s]" [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^/?\s]+\.html[?\s]" [NC]
+RewriteRule ^(band|music|members|live|merch|contact|epk|impressum|datenschutz|thanks|merch_preview)\.html$ /$1 [R=301,L]
+
+# Hauptseiten immer ohne abschließenden Schrägstrich.
+RewriteRule ^(band|music|members|live|merch|contact|epk|impressum|datenschutz|thanks|merch_preview)/$ /$1 [R=301,L]
+
+# Vorhandene Dateien und Verzeichnisse (inkl. versteckter Kampagnenseiten) unverändert lassen.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(band|music|members|live|merch|contact|epk|impressum|datenschutz|thanks|merch_preview)$ $1.html [L]
+
+# EPK-Dateien nicht indexieren; Direktdownloads bleiben möglich.
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow" "expr=%{REQUEST_URI} =~ m#^/assets/(downloads|press-kit)/#"
+</IfModule>

@@ -60,7 +60,18 @@ Beim Austausch einer Datei möglichst denselben Dateinamen behalten. Auch das EP
 
 1. Sicherheitskopie machen, Änderungen speichern.
 2. Falls SEO-Texte oder Social-Vorschaudaten geändert wurden: `sync-meta.cmd` unter Windows oder `node tools/sync-meta.js` ausführen (Node.js nötig).
-3. Website über einen Webserver mit Clean-URL-Unterstützung testen, nicht per Doppelklick auf HTML-Dateien. Der Hoster muss z. B. `/band` als `band.html` ausliefern.
-4. Geänderte Dateien hochladen und die betroffene Seite prüfen. Bei Fehlern die Sicherheitskopie wiederherstellen.
+3. Website auf dem Webserver testen, nicht per Doppelklick auf HTML-Dateien. Die `.htaccess` sorgt bei STRATO für die Clean URLs.
+4. Geänderte Dateien per SFTP bei STRATO hochladen und die betroffene Seite prüfen. Bei Fehlern die Sicherheitskopie wiederherstellen.
 
 Design, JavaScript-Logik und versteckte Kampagnenfunktionen bleiben bei normaler Pflege unangetastet. Rechtstexte stehen in `impressum.html` und `datenschutz.html`.
+
+## Einmalig zum Launch (STRATO)
+
+- Domain `caotix.de` buchen und dem Webspace zuordnen; SSL-Zertifikat aktivieren und „SSL erzwingen“ einschalten.
+- Inhalt dieses Ordners (inklusive der versteckten Datei `.htaccess`) direkt in das Domain-Hauptverzeichnis hochladen. README-Dateien, `tools/` und `sync-meta.cmd` nur lokal behalten.
+- AVV mit STRATO abschließen; Rechtstexte, Betreiberangaben und bestehende Vereinbarungen mit Form.taxi bzw. E-Mail-Dienst bestätigen.
+- Bei Form.taxi die erlaubte Domain und ggf. Weiterleitung auf `https://caotix.de/thanks` prüfen. Testnachricht abschicken.
+- Navigation, direkte URLs, verschachtelte 404-Fehler, EPK-Downloads, Easter Eggs und mobile Ansicht testen.
+- Sobald verfügbar: `site.spotify` und die Release-Links (`presave`, `spotify`, `youtube`, `apple`) in `content.js` ergänzen.
+
+Diese Version ist für STRATO am Domain-Hauptverzeichnis vorgesehen, nicht für GitHub Pages.
